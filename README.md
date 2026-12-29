@@ -25,7 +25,7 @@ Then run `/mcp auth boardmark` inside Gemini CLI and finish the sign-in in your 
 
 ## Cursor
 
-Install **BoardMark** from the Cursor Marketplace, or add this to `~/.cursor/mcp.json`:
+Add this to `~/.cursor/mcp.json` (the Cursor Marketplace listing is in review):
 
 ```json
 {"mcpServers":{"boardmark":{"url":"https://mcp.boardmark.ai/mcp"}}}
