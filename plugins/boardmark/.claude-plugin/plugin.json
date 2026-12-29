@@ -1,0 +1,27 @@
+{
+  "name": "boardmark",
+  "version": "0.1.0",
+  "description": "Work on BoardMark cards from Claude Code: start a card, hand off, stand-up, release check, test results and project docs. Beta.",
+  "author": { "name": "I C Develop Co., Ltd", "email": "support@boardmark.ai", "url": "https://www.boardmark.ai" },
+  "homepage": "https://www.boardmark.ai/mcp",
+  "repository": "https://github.com/i-c-develop/boardmark",
+  "license": "MIT",
+  "keywords": ["project-management", "issue-tracking", "scrum", "kanban", "mcp"],
+  "mcpServers": {
+    "boardmark": { "type": "http", "url": "https://mcp.boardmark.ai/mcp" }
+  },
+  "userConfig": {
+    "project_hint": {
+      "type": "boolean",
+      "title": "Tell Claude which project this folder is",
+      "description": "When a session opens, read .boardmark.json in the folder and name its BoardMark project. Nothing is sent anywhere.",
+      "default": true
+    },
+    "card_reminder": {
+      "type": "boolean",
+      "title": "Remind Claude to update the card",
+      "description": "Once per session, when files changed after a card was started and the card was not updated.",
+      "default": true
+    }
+  }
+}
