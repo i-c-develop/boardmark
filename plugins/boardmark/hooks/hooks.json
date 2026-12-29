@@ -1,0 +1,23 @@
+{
+  "description": "Names the folder's BoardMark project when a session opens, and reminds once to update a started card.",
+  "hooks": {
+    "SessionStart": [
+      { "matcher": "startup|clear|compact", "hooks": [
+        { "type": "command", "command": "command -v node >/dev/null 2>&1 || exit 0; node \"${CLAUDE_PLUGIN_ROOT}/hooks/project-hint.mjs\"", "timeout": 10 }
+      ] }
+    ],
+    "PostToolUse": [
+      { "matcher": "^mcp__.*__(update_issue|transition_issue|add_comment|create_doc)$", "hooks": [
+        { "type": "command", "command": "command -v node >/dev/null 2>&1 || exit 0; node \"${CLAUDE_PLUGIN_ROOT}/hooks/card-reminder.mjs\"", "timeout": 10 }
+      ] },
+      { "matcher": "Edit|Write|NotebookEdit", "hooks": [
+        { "type": "command", "command": "command -v node >/dev/null 2>&1 || exit 0; node \"${CLAUDE_PLUGIN_ROOT}/hooks/card-reminder.mjs\"", "timeout": 10 }
+      ] }
+    ],
+    "Stop": [
+      { "hooks": [
+        { "type": "command", "command": "command -v node >/dev/null 2>&1 || exit 0; node \"${CLAUDE_PLUGIN_ROOT}/hooks/card-reminder.mjs\"", "timeout": 10 }
+      ] }
+    ]
+  }
+}
