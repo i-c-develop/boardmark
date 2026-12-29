@@ -1,0 +1,8 @@
+{
+  "name": "boardmark-tools",
+  "description": "BoardMark for Claude Code: your board's tools, six commands and two small reminders. Beta.",
+  "owner": { "name": "I C Develop Co., Ltd", "email": "support@boardmark.ai", "url": "https://www.boardmark.ai" },
+  "plugins": [
+    { "name": "boardmark", "source": "./plugins/boardmark", "description": "Work on BoardMark cards from Claude Code: start a card, hand off, stand-up, release check, test results and project docs. Beta." }
+  ]
+}
