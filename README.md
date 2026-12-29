@@ -2,7 +2,18 @@
 
 Connect your AI agent to [BoardMark](https://www.boardmark.ai), the issue board where every issue, comment, sprint and project doc is a markdown file. The agent works with exactly the rights of your BoardMark account.
 
-This repository holds only configuration: it points your client at BoardMark's hosted MCP server, `https://mcp.boardmark.ai/mcp` (Streamable HTTP, OAuth 2.1 sign-in). No BoardMark source code lives here.
+This repository holds the configuration that points your client at BoardMark's hosted MCP server, `https://mcp.boardmark.ai/mcp` (Streamable HTTP, OAuth 2.1 sign-in), and the BoardMark plugin for Claude Code. The source code of BoardMark itself does not live here.
+
+## Claude Code (plugin, beta)
+
+```
+/plugin marketplace add i-c-develop/boardmark
+/plugin install boardmark@boardmark-tools
+```
+
+Then run `/mcp`, pick `boardmark` and sign in in your browser. One install brings the connection, six commands (`/boardmark:start-card`, `hand-off`, `standup`, `release-check`, `test-results`, `pull-docs`) and two hooks that run on your computer only and send nothing. What each one does and how to turn a hook off: [plugins/boardmark](plugins/boardmark/README.md).
+
+Beta: not fully tested yet, so you may meet bugs. Tell us at support@boardmark.ai.
 
 ## Gemini CLI
 
