@@ -24,6 +24,18 @@ Then run `/mcp`, pick `boardmark`, and sign in in your browser.
 | `/boardmark:test-results T-7` | Sends test results, after you have seen them | Results in the test run |
 | `/boardmark:pull-docs WEB` | Copies a project's docs to a local folder or Obsidian vault | Files on your computer only |
 
+## What Claude can change on your board
+
+The commands above are the short way. The connection also gives Claude BoardMark's other tools, so you can ask for more in plain language. What they can do:
+
+- **Create and update:** issues, comments, docs, sprints, releases, test results, links and attached files. They also move issues through your workflow and assign them.
+- **Overwrite:** editing an issue, comment, doc or sprint replaces its text. Older versions stay in the history.
+- **Delete:** an issue together with its subtasks (Claude cannot undo this), a file attached through this connection (gone for good), a comment (your own, or any if you are a project admin), and project docs (these can be restored).
+- **Send:** comments, @mentions, assignments and status changes notify your teammates by email, and in the chat apps and webhooks your team has connected. Support cases and replies go to the BoardMark team.
+- **Business documents:** in a sales deal, create a quotation, billing note or receipt as PDF. The PDF is attached to the deal and is not sent to the customer.
+
+They cannot move money, publish on the public web, invite or remove people, change roles, access or your plan, or delete a project. Starting a sprint, shipping a release and approving a requirement stay with a person. Every change Claude makes is marked in the history as made by an AI agent.
+
 ## Tell Claude which project a folder is
 
 Add a file named `.boardmark.json` to the folder:
